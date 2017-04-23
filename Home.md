@@ -8,6 +8,7 @@ La API nos permite conocer la cantidad de mujeres que viven por vivienda en todo
 
 |Request|
 | GET /api/barris |
+|-----------------|
 |-------|--------|-------------|
 | Param | Values | Descripción |
 |||no hay parametros|
