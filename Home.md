@@ -1,10 +1,10 @@
-### Documentación de la API
+# Documentación de la API
 La API nos permite conocer la cantidad de mujeres que viven por vivienda en todos los barrios de Barcelona.
 
-### **Llamada:**
+## **Llamada:**
 * api/viviendas
 
-### **/api/barris**
+## **/api/barris**
 
 **Request** 
 **GET /api/barris**
