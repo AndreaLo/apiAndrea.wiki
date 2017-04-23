@@ -6,8 +6,8 @@ La API nos permite conocer la cantidad de mujeres que viven por vivienda en todo
 
 ### **/api/barris**
 
-**Request **
-**GET /api/barris **
+**Request** 
+**GET /api/barris**
 
 | Param | Values | Descripción |
 |-------|--------|-------------|
@@ -15,8 +15,8 @@ La API nos permite conocer la cantidad de mujeres que viven por vivienda en todo
 
 Aquesta response retorna les dades en format **JSON**.
 
-** Response : JSON **
-** GET /api/barris **
+**Response : JSON**
+**GET /api/barris**
 
 | Param | Values | Descripción |
 |--|--|--|
